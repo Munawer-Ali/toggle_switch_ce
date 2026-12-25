@@ -188,7 +188,17 @@ class _ToggleSwitchState extends State<ToggleSwitch>
   @override
   void initState() {
     super.initState();
+    _computeConfig();
+  }
 
+  @override
+  void didUpdateWidget(ToggleSwitch oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    // Labels, icons or border may have changed, e.g. fewer labels (#95).
+    _computeConfig();
+  }
+
+  void _computeConfig() {
     /// Searches for largest totalSwitches value
     _totalSwitches = widget.totalSwitches ??
         [
