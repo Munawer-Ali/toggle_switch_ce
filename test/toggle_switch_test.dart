@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:toggle_switch/toggle_switch.dart';
+import 'package:toggle_switch_ce/toggle_switch.dart';
 
 void main() {
   testWidgets('Can set active background color', (WidgetTester tester) async {

@@ -1,3 +1,13 @@
+## [2.4.0]
+
+First release as `toggle_switch_ce`, a maintained fork of `toggle_switch` 2.3.0.
+
+* Fixed `RangeError` when the number of labels/icons changes (#95).
+* `onToggle` no longer fires when tapping the already active switch (#102 by @Vasusn).
+* Default active background uses `colorScheme.primary` (#103 by @Vasusn).
+* Removed `const` that breaks newer Flutter versions (#107 by @w-solutions).
+* Requires Dart 3.4 / Flutter 3.22.
+
 ## 2.3.0
 * Added customWidgets option:
     - overrides default widgets, foreground colors

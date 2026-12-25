@@ -4,13 +4,13 @@ version: 2.3.0
 publish_to: none
 
 environment:
-  sdk: '>=2.12.0 <4.0.0'
+  sdk: ^3.4.0
 
 dependencies:
   flutter:
     sdk: flutter
 
-  toggle_switch:
+  toggle_switch_ce:
     path: ../
 
   font_awesome_flutter: ^10.7.0

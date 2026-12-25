@@ -1,4 +1,16 @@
-# Toggle Switch
+# toggle_switch_ce
+
+[![pub package](https://img.shields.io/pub/v/toggle_switch_ce.svg)](https://pub.dev/packages/toggle_switch_ce)
+
+A maintained fork of [toggle_switch](https://pub.dev/packages/toggle_switch) by Pramod Joshi, which has not been released since March 2024. Same API.
+
+**What's fixed in this fork**
+- No more `RangeError` when the number of labels/icons changes (#95)
+- `onToggle` is not fired again when tapping the already active switch (#102 by @Vasusn)
+- Default active color uses `colorScheme.primary` instead of the deprecated `primaryColor` (#103 by @Vasusn)
+- Builds on the newest Flutter versions (#107 by @w-solutions)
+
+**Switching from toggle_switch:** change the dependency to `toggle_switch_ce` and the import to `package:toggle_switch_ce/toggle_switch.dart`.
 
 A simple toggle switch widget. It can be fully customized with desired icons, width, colors, text, corner radius, animation etc. It also maintains selection state.
 
@@ -9,13 +21,13 @@ In the `pubspec.yaml` of your flutter project, add the following dependency:
 ```yaml
 dependencies:
   ...
-  toggle_switch: ^2.3.0
+  toggle_switch_ce: ^2.4.0
 ```
 
 Import it:
 
 ```dart
-import 'package:toggle_switch/toggle_switch.dart';
+import 'package:toggle_switch_ce/toggle_switch.dart';
 ```
 
 ## Usage Examples
@@ -576,3 +588,14 @@ Directionality(
 ## Code Contributors
 
 [![](https://contrib.rocks/image?repo=PramodJoshi/toggle_switch)](https://github.com/PramodJoshi/toggle_switch/graphs/contributors)
+
+## FAQ
+
+**Is toggle_switch still maintained?**
+The original `toggle_switch` package has not had a release since 2024. `toggle_switch_ce` is a maintained fork with the same API.
+
+**toggle_switch RangeError when changing labels?**
+Fixed in `toggle_switch_ce`, the widget recomputes its layout when labels or icons change.
+
+**Where do I report bugs?**
+On the [issue tracker](https://github.com/Munawer-Ali/toggle_switch_ce/issues).

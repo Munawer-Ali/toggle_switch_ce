@@ -1,10 +1,10 @@
 //Credit : @Eugene (https://stackoverflow.com/questions/56340682/flutter-equvalent-android-toggle-switch)
 import 'package:flutter/material.dart';
-import 'package:toggle_switch/src/custom_border_paint.dart';
+import 'package:toggle_switch_ce/src/custom_border_paint.dart';
 import 'dart:math';
 
-import 'package:toggle_switch/src/row_to_column.dart';
-import 'package:toggle_switch/src/utils.dart';
+import 'package:toggle_switch_ce/src/row_to_column.dart';
+import 'package:toggle_switch_ce/src/utils.dart';
 
 typedef OnToggle = void Function(int? index);
 typedef CancelToggle = Future<bool> Function(int? index);

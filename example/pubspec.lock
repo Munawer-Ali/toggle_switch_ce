@@ -176,13 +176,13 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.7.12"
-  toggle_switch:
+  toggle_switch_ce:
     dependency: "direct main"
     description:
       path: ".."
       relative: true
     source: path
-    version: "2.3.0"
+    version: "2.4.0"
   vector_math:
     dependency: transitive
     description:
@@ -201,4 +201,4 @@ packages:
     version: "15.4.0"
 sdks:
   dart: ">=3.11.0-0 <4.0.0"
-  flutter: ">=3.18.0-18.0.pre.54"
+  flutter: ">=3.22.0"
