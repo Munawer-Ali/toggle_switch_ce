@@ -1,3 +1,7 @@
+## [2.4.1]
+
+* Imports `package:flutter/widgets.dart` wherever Material isn't needed, so the package analyzes cleanly on Flutter 3.47+ (Material moving to `material_ui`) and still supports older Flutter versions.
+
 ## [2.4.0]
 
 First release as `toggle_switch_ce`, a maintained fork of `toggle_switch` 2.3.0.

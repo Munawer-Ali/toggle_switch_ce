@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class Utils {
   /// Calculates width to prevent overflow by taking screen width into account.

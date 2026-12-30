@@ -1,7 +1,7 @@
 name: toggle_switch_ce
 description: >-
   Maintained fork of toggle_switch. Customizable Flutter toggle switch with text, icons, colors, gradients and vertical layout.
-version: 2.4.0
+version: 2.4.1
 repository: https://github.com/Munawer-Ali/toggle_switch_ce
 issue_tracker: https://github.com/Munawer-Ali/toggle_switch_ce/issues
 topics:
