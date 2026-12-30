@@ -21,7 +21,7 @@ In the `pubspec.yaml` of your flutter project, add the following dependency:
 ```yaml
 dependencies:
   ...
-  toggle_switch_ce: ^2.4.0
+  toggle_switch_ce: ^2.4.2
 ```
 
 Import it:
